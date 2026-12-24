@@ -1,0 +1,11 @@
+data/*.zip
+data/*.csv
+.venv/
+__pycache__/
+*.pyc
+.env
+**/.pbi/
+*.log
+
+.tools/
+github-ready.zip

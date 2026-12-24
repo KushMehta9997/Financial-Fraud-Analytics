@@ -1,0 +1,14 @@
+{
+  "name": "Fraud Intelligence",
+  "dataColors": [
+    "#137E87",
+    "#E96B61",
+    "#2B4B70",
+    "#F4B565",
+    "#8CA9B1",
+    "#9688C3"
+  ],
+  "background": "#F2F5F8",
+  "foreground": "#183044",
+  "tableAccent": "#137E87"
+}

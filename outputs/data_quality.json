@@ -1,0 +1,11 @@
+{
+  "source": "https://www.kaggle.com/datasets/ealaxi/paysim1",
+  "sha256": "f7eef9ffad5cfa64a034143a5c9b30491d189420b273d5ad5723ca40b596613d",
+  "raw_rows": 6362620,
+  "valid_rows": 6362620,
+  "rejected_rows": 0,
+  "fraud_rows": 8213,
+  "flagged_rows": 16,
+  "total_amount_cents": 114439294475977,
+  "fraud_amount_cents": 1205641542784
+}

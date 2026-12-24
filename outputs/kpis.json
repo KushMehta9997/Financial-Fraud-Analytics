@@ -1,0 +1,11 @@
+{
+  "total_transactions": 6362620,
+  "total_amount": "1144392944759.77",
+  "fraud_transactions": 8213,
+  "fraud_amount": "12056415427.84",
+  "fraud_rate_pct": "0.1291",
+  "flagged_transactions": 16,
+  "true_positive": 16,
+  "false_positive": 0,
+  "false_negative": 8197
+}

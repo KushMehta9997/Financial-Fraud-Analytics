@@ -1,0 +1,2 @@
+total_transactions,total_amount,fraud_transactions,fraud_amount,fraud_rate_pct,flagged_transactions,true_positive,false_positive,false_negative
+6362620,1144392944759.77,8213,12056415427.84,0.1291,16,16,0,8197

@@ -1,0 +1,11 @@
+Total Transactions = SUM('Fraud Cube'[transaction_count])
+Fraud Transactions = COALESCE(CALCULATE([Total Transactions], 'Fraud Cube'[is_fraud] = 1), 0)
+Fraud Rate = DIVIDE([Fraud Transactions], [Total Transactions])
+Total Transaction Value = SUM('Fraud Cube'[transaction_amount])
+Fraud Transaction Value = COALESCE(CALCULATE([Total Transaction Value], 'Fraud Cube'[is_fraud] = 1), 0)
+Flagged Transactions = COALESCE(CALCULATE([Total Transactions], 'Fraud Cube'[is_flagged_fraud] = 1), 0)
+True Positives = COALESCE(CALCULATE([Total Transactions], 'Fraud Cube'[is_fraud] = 1, 'Fraud Cube'[is_flagged_fraud] = 1), 0)
+False Positives = CALCULATE([Total Transactions], 'Fraud Cube'[is_fraud] = 0, 'Fraud Cube'[is_flagged_fraud] = 1)
+Flag Recall = DIVIDE([True Positives],[Fraud Transactions])
+Flag Precision = DIVIDE([True Positives],[Flagged Transactions])
+
